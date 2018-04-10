@@ -2,16 +2,6 @@ Welcome to the DeepMeerkat wiki!
 
 If you find an issue please submit it with your operating system, version number, and a screenshot of the error message. DeepMeerkat is in active development, and benefits greatly from bug reports.
 
-Known issues:
-* Installing on Mac OSX High Sierra is awkward.
-
-[Issue](https://github.com/bw4sz/DeepMeerkat/issues/3)
-
-* Older Windows Versions (> 10) may need a CODEC pack to read a variety of video types. This is still being investigated, but occasionally videos will appear corrupted because DeepMeerkat doesn't have access to the video CODEC to decode them. This can be solved by downloading a codec pack
-
-[Codec Link](https://www.codecguide.com/download_k-lite_codec_pack_mega.htm)
-
-* If exiting early from an on-going run, DeepMeerkat needs to be killed from applications manager.
 
 ---
 # Release Notes
@@ -24,3 +14,16 @@ Known issues:
 __How can I run motion detection, without image classification, on my videos?__
 
 By going to advanced settings and turning "Tensorflow threshold to 1", this effectively eliminates all classification of motion events. Literally what this means is, "Only return frames with a probability of background greater than 1". Since this is not possible, all motion events, regardless of their similarity to training data, are returned. 
+
+---
+# Known issues
+
+* Installing on Mac OSX High Sierra is awkward.
+
+[Issue](https://github.com/bw4sz/DeepMeerkat/issues/3)
+
+* Older Windows Versions (> 10) may need a CODEC pack to read a variety of video types. This is still being investigated, but occasionally videos will appear corrupted because DeepMeerkat doesn't have access to the video CODEC to decode them. This can be solved by downloading a codec pack
+
+[Codec Link](https://www.codecguide.com/download_k-lite_codec_pack_mega.htm)
+
+* If exiting early from an on-going run, DeepMeerkat needs to be killed from applications manager.
