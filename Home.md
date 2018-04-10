@@ -15,3 +15,8 @@ Known issues:
 # Release Notes
 
 * v0.0.6: Based on feedback from users, I added a video clip option. Instead of outputting individual frames, DeepMeerkat will return .avi files of events. I added some reasonable rules on video duration (> 2 seconds) and combining clips within 20 seconds for ease of organization. Still to do is better integration with the annotations file. Also note that since clips are being generated outside of DeepMeerkat (much faster), one cannot select the overlay annotations or drawing bounding box advanced settings.
+
+--- 
+# Frequently Asked Questions
+
+* ** I would like just to run motion detection, no image classification, on my videos. How can I do that in DeepMeerkat**. By going to advanced settings and turning "Tensorflow threshold to 1", this effectively eliminates all classification of motion events. Literally what this means is, "Only return frames with a probability of background greater than 1". Since this is not possible, all motion events, regardless of their similarity to training data, are returned. 
