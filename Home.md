@@ -19,6 +19,6 @@ Known issues:
 --- 
 # Frequently Asked Questions
 
-_How can I run motion detection, without image classification, on my videos?
+__How can I run motion detection, without image classification, on my videos?__
 
 By going to advanced settings and turning "Tensorflow threshold to 1", this effectively eliminates all classification of motion events. Literally what this means is, "Only return frames with a probability of background greater than 1". Since this is not possible, all motion events, regardless of their similarity to training data, are returned. 
