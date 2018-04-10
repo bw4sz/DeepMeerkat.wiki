@@ -10,3 +10,8 @@ Known issues:
 * Older Windows Versions (> 10) may need a CODEC pack to read a variety of video types. This is still being investigated, but occasionally videos will appear corrupted because DeepMeerkat doesn't have access to the video CODEC to decode them. This can be solved by downloading a codec pack
 
 [Codec Link](https://www.codecguide.com/download_k-lite_codec_pack_mega.htm)
+
+---
+# Release Notes
+
+* v0.0.6: Based on feedback from users, I added a video clip option. Instead of outputting individual frames, DeepMeerkat will return .avi files of events. I added some reasonable rules on video duration (> 2 seconds) and combining clips within 20 seconds for ease of organization. Still to do is better integration with the annotations file. Also note that since clips are being generated outside of DeepMeerkat (much faster), one cannot select the overlay annotations or drawing bounding box advanced settings.
