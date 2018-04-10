@@ -11,6 +11,8 @@ Known issues:
 
 [Codec Link](https://www.codecguide.com/download_k-lite_codec_pack_mega.htm)
 
+* If exiting early from an on-going run, DeepMeerkat needs to be killed from applications manager.
+
 ---
 # Release Notes
 
