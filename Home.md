@@ -6,6 +6,8 @@ If you find an issue please submit it with your operating system, version number
 ---
 # Release Notes
 
+* v0.0.8: Continued bug fixes for video editing. Better naming of output clips.
+
 * v0.0.7: Minor bug fixes to video editing. Added useful user settings to the advanced settings screen. Now there is a check box for motion detection only, so users can "revert" back to MotionMeerkat.
 
 * v0.0.6: Based on feedback from users, I added a video clip option. Instead of outputting individual frames, DeepMeerkat will return .avi files of events. I added some reasonable rules on video duration (> 2 seconds) and combining clips within 20 seconds for ease of organization. Still to do is better integration with the annotations file. Also note that since clips are being generated outside of DeepMeerkat (much faster), one cannot select the overlay annotations or drawing bounding box advanced settings.
