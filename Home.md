@@ -33,3 +33,5 @@ As of v0.0.7, I have added a Motion Detection Only box in advanced settings. Thi
 [Codec Link](https://www.codecguide.com/download_k-lite_codec_pack_mega.htm)
 
 * If exiting early from an on-going run, DeepMeerkat needs to be killed from applications manager.
+
+* Interlaced videos. Some older video cameras combine frames to create interlaced videos. This creates smoother video, but makes the underlying frames difficult to use. This is characteristic of blurred horizontal lines when reviewing frames after running in training mode. I highly suggest not using interlaced video if possible. The good news is that most modern cameras have switched to progressive video.
